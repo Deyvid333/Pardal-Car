@@ -1,12 +1,189 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="assets/CSS/cores.css">
     <link rel="stylesheet" href="assets/CSS/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Pardal Car</title>
 </head>
+
 <body>
-    
+    <header>
+        <img src="assets/Imagens/logo-pardal-car.png" class="logo" alt="Logo da empresa">
+
+        <button type="button" class="menu-hamburguer" aria-label="Abrir menu">
+            <span class="barra"></span>
+            <span class="barra"></span>
+            <span class="barra"></span>
+        </button>
+    </header>
+
+    <section class="hero">
+
+
+        <h1>Oficina mecânica em <br>Engenho Novo, <br> Barueri</h1>
+
+        <p class="texto-medio-hero">Transparência do início ao fim.</p>
+
+        <p class="paragrafo-hero">Mecânica geral e revisão para carros <br> nacionais e importados. Atendimento com <br>
+            compromisso, clareza e orçamento gratuito.</p>
+
+        <button class="btn-hero">Solicitar orçamento grátis</button>
+
+        <p class="paragrafo-hero">14 ANOS DE MERCADO · DESDE 2012</p>
+
+        <img src="assets/Imagens/foto-oficina.jpg" alt="Foto da oficina">
+    </section>
+
+    <section class="informacoes">
+        <article>
+            <div class="card-informacoes">
+                <p class="icon-informacoes">14</p>
+                <h4 class="h4-informacoes">Anos de mercado</h4>
+                <p class="p-informacoes">Desde 2012</p>
+            </div>
+            <div class="card-informacoes">
+                <p class="icon-informacoes">R$</p>
+                <h4 class="h4-informacoes">Orçamento gratuito</h4>
+                <p class="p-informacoes">sem compromisso</p>
+            </div>
+        </article>
+        <article>
+            <div class="card-informacoes">
+                <p class="icon-informacoes">teste</p>
+                <h4 class="h4-informacoes">transparencia</h4>
+                <p class="p-informacoes">peças a disposição</p>
+            </div>
+            <div class="card-informacoes">
+                <p class="icon-informacoes">90</p>
+                <h4 class="h4-informacoes">dias de garantia</h4>
+                <p class="p-informacoes">na maioria dos serviços</p>
+            </div>
+        </article>
+    </section>
+
+    <section class="servicos">
+        <p class="texto-vermelho-servicos">nossos serviços</p>
+        <h2>Mecânica e Manutenção Automotiva</h2>
+        <p class="texto-servico">Mecânica geral e revisão. Consulte a oficina <br> para confirmar o serviço adequado ao
+            <br> veiculo
+        </p>
+
+        <article class="principais-servicos">
+            <div class="card-servicos">
+                <p class="texto-card-servico">01 / EM DESTAQUE</p>
+                <h4 class="h4-card-servico">Troca de correia</h4>
+                <p class="descricao-card">Um dos serviços que mais movimentam a <br> oficina. Solicite um orçamento para
+                    o seu <br> veículo.</p>
+            </div>
+            <div class="card-servicos">
+                <p class="texto-card-servico">02 / EM DESTAQUE</p>
+                <h4 class="h4-card-servico">Troca de óleo</h4>
+                <p class="descricao-card">Orçamento individual conforme o modelo <br> e o ano do veículo.</p>
+            </div>
+            <div class="card-servicos">
+                <p class="texto-card-servico">03 / EM DESTAQUE</p>
+                <h4 class="h4-card-servico">Mecânica geral e revisão</h4>
+                <p class="descricao-card">Converse com a oficina para confirmar o <br> atendimento necessário.</p>
+            </div>
+        </article>
+
+        <p class="texto-serviço-obs">Não atendemos câmbio, motos ou caminhões.</p>
+
+    </section>
+    <section class="contato">
+        <h2 class="titulo-contato">Seu carro precisa de <br> atenção? Vamos conversar.</h2>
+        <p class="texto-contato">O valor varia conforme modelo, ano e peças <br> necessárias. Por isso, cada orçamento é
+            <br> feito individualmente e enviado pelo <br> WhatsApp
+        </p>
+        <ol class="lista-contato">
+            <li>
+                <div>
+                    <h6 class="titulo-lista-contato">Informe o carro</h6>
+                    <p class="texto-lista-contato">Marca, modelo e ano.</p>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <h6 class="titulo-lista-contato">Conte o que precisa</h6>
+                    <p class="texto-lista-contato">Descreva o serviço.</p>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <h6 class="titulo-lista-contato">Receba o orçamento</h6>
+                    <p class="texto-lista-contato">Sem custo, pelo WhatsApp.</p>
+                </div>
+            </li>
+        </ol>
+
+        <article class="form">
+
+            <h3 class="titulo-form-contato">Peça seu orçamento</h3>
+            <p class="texto-form-contato">Preencha os dados para iniciar a conversa no WhatsApp.</p>
+            <label for="">MARCA E MODELO</label>
+            <input type="text" placeholder="Ex.: Honda Civic">
+
+            <label for="">ANO</label>
+            <input type="text" placeholder="Ex.: 2018">
+
+            <label for="">SERVIÇO</label>
+            <input type="text" list="servicos" placeholder="Selecione o serviço">
+            <datalist id="servicos">
+                <option value="troca de óleo"></option>
+                <option value="revisão de freio"></option>
+                <option value="troca de pastilha"></option>
+            </datalist>
+
+            <label for="">DETALHES (OPCIONAL)</label>
+            <textarea name="" id="" placeholder="O que o carro precisa?"></textarea>
+
+            <button class="button-form-contato">Continuar pelo WhatsApp</button>
+
+        </article>
+
+    </section>
+
+    <section class="compromisso">
+
+        <p class="texto-vermelho">NOSSO COMPROMISSO</p>
+        <h3 class="titulo-compromisso">Você sabe o que foi feito no seu carro.</h3>
+
+        <div class="div-compromisso">
+            <h4 class="titulo-div-compromisso">Transparência em cada serviço</h4>
+            <p class="texto-div-compromisso">Compromisso em solucionar o problema sem enganação e com transparência no serviço prestado</p>
+        </div>
+
+        <ol>
+            <li>
+                <div>
+                    <h5>Sem enganação</h5>
+                    <p>Compromisso com a solução do problema.</p>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <h5>Serviço transparente</h5>
+                    <p>Clareza sobre o serviço prestado.</p>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <h5>Peças à disposição</h5>
+                    <p>As peças substituídas ficam disponíveis para conferência.</p>
+                </div>
+            </li>
+        </ol>
+    </section>
+
+
 </body>
+
 </html>

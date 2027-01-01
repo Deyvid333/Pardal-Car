@@ -1,0 +1,38 @@
+/* =========================================================
+   PARDAL CAR - Paleta de cores
+   Como usar: var(--nome-da-cor)
+   Exemplo:   background-color: var(--cor-primaria);
+   ========================================================= */
+
+:root {
+
+  /* ---------- PRIMÁRIA (a cor da marca: vermelho) ----------
+     Botões principais, links, títulos pequenos em destaque */
+  --cor-primaria: #E3262C;
+  --cor-primaria-escura: #C41E24;   /* use no :hover e em texto vermelho pequeno sobre fundo claro */
+
+  /* ---------- SECUNDÁRIA (preto) ----------
+     Cabeçalho, rodapé, seção de orçamento, cartão de transparência */
+  --cor-secundaria: #101113;
+
+  /* ---------- DESTAQUE ----------
+     Etiquetas ("01 / Em destaque"), fundo dos ícones */
+  --cor-destaque: #FFF0F1;          /* rosa bem clarinho */
+  --cor-whatsapp: #25D366;          /* verde do WhatsApp (opcional, só para o botão do WhatsApp) */
+
+  /* ---------- FUNDOS ---------- */
+  --cor-fundo: #FFFFFF;             /* seções brancas */
+  --cor-fundo-claro: #F5F6F7;       /* seções cinza clarinho (serviços, informações, como chegar) */
+  --cor-fundo-escuro: #101113;      /* mesmo preto da secundária, para seções escuras */
+
+  /* ---------- TEXTOS ---------- */
+  --cor-texto: #17191C;             /* títulos e texto principal sobre fundo claro */
+  --cor-texto-suave: #555C63;       /* descrições e textos de apoio sobre fundo claro */
+  --cor-texto-claro: #FFFFFF;       /* texto sobre fundo escuro */
+  --cor-texto-claro-suave: #D2D4D6; /* texto de apoio sobre fundo escuro */
+  --cor-placeholder: #8A9097;       /* texto de exemplo dentro dos campos do formulário */
+
+  /* ---------- BORDAS ---------- */
+  --cor-borda: #E0E2E5;             /* cartões e divisórias */
+  --cor-borda-campo: #CDD1D5;       /* campos do formulário */
+}

@@ -1,0 +1,313 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #101113;
+}
+
+header .logo {
+    width: 150px;
+}
+
+.menu-hamburguer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-hamburguer .barra {
+    width: 100%;
+    height: 3px;
+    background-color: #FFFFFF;
+}
+
+/* textos hero */
+
+.texto-medio-hero {
+    font-size: 16px;
+    color: #E3262C;
+    ;
+    margin-top: 30px;
+}
+
+h1 {
+    font-size: 30px;
+    color: #FFFFFF;
+    margin-top: 20px;
+    font-weight: 400;
+}
+
+section.hero p.paragrafo-hero {
+    font-size: 14px;
+    color: #FFFFFF;
+    margin-top: 20px;
+    font-weight: 400;
+}
+
+/* inicio hero */
+
+section.hero {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #101113;
+    padding: 24px;
+}
+
+.btn-hero {
+    background-color: #E3262C;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+
+
+/* textos section informações */
+
+.icon-informacoes {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+    color: #E3262C;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.h4-informacoes {
+    font-size: 0.7rem;
+    color: #101113;
+}
+
+.p-informacoes {
+    font-size: 0.7rem;
+    color: #555C63;
+    margin-top: 5px;
+}
+
+
+
+
+/* inicio section informações */
+section.informacoes {
+    display: flex;
+    justify-content: space-between;
+    background-color: #F5F6F7;
+    padding: 24px;
+    gap: 24px;
+
+}
+
+
+.card-informacoes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+/* texto section serviços */
+.texto-vermelho-servicos {
+    color: #E3262C;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.servicos h2 {
+    margin-bottom: 16px;
+}
+
+.texto-servico {
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+
+/* texto dos cards da section serviço */
+
+.texto-card-servico {
+    color: #E3262C;
+    background-color: #FFF0F1;
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 18px;
+    margin-bottom: 12px;
+     
+
+}
+
+.h4-card-servico {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.descricao-card {
+    font-size: 0.9rem;
+    color: #555C63;
+}
+
+
+/* inicio section serviços */
+
+section.servicos {
+    padding: 24px;
+    background-color: #E0E2E5;
+
+}
+
+.principais-servicos {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.card-servicos {
+    background-color: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    height: 180px;
+}
+
+.texto-serviço-obs{
+    margin-top: 18px;
+}
+
+
+
+/* formatação de texto da section contato */
+
+.titulo-contato{
+    color: #FFFFFF;
+    margin-bottom: 12px;
+}
+
+.texto-contato{
+    color: #D2D4D6;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+}
+
+/* inicio da section contato */
+.contato{
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    background-color: #101113;
+}
+
+.lista-contato {
+    list-style: none;
+    counter-reset: posicao;
+}
+
+.lista-contato li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    counter-increment: posicao;
+}
+
+.lista-contato li::before {
+    content: counter(posicao);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #FFF;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.titulo-lista-contato {
+    color: #FFF;
+}
+
+.texto-lista-contato {
+    color: #D2D4D6;
+    font-size: 0.9rem;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.titulo-form-contato{
+    color: #17191C;
+    font-size: 1.4rem;
+}
+
+.texto-form-contato{
+    color: #555C63;
+    font-size: 0.85rem;
+}
+
+.form input, .form textarea{
+    height: 50px;
+    border-radius: 8px;
+    border: solid 1px #CDD1D5;
+    padding-left: 12px;
+}
+
+.form textarea{
+    
+    height: 100px;
+    padding-top: 12px;
+    resize: none;
+}
+
+.form label{
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #555C63;
+}
+
+.button-form-contato{
+    
+    background-color: #E3262C;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+
