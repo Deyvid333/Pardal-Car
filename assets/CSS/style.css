@@ -132,7 +132,7 @@ section.informacoes {
 }
 
 /* texto section serviços */
-.texto-vermelho-servicos {
+.texto-vermelho-servicos, .texto-vermelho {
     color: #E3262C;
     font-size: 16px;
     margin-bottom: 8px;
@@ -308,6 +308,74 @@ section.servicos {
     border-radius: 8px;
     font-weight: 600;
 }
+/* formatação de texto da section compromisso */
+
+.titulo-compromisso{
+    color: #17191C;
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
 
 
 
+/* inicio da section compromisso */
+.compromisso{
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.div-compromisso{
+    background-color: #101113;
+    padding: 16px;
+    border-radius: 12px;
+    gap: 16px;
+}
+
+.titulo-div-compromisso{
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.texto-div-compromisso{
+    color: #D2D4D6;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+
+
+.compromisso h5{
+    font-size: 1rem;
+}
+
+.compromisso ol p{
+    color: #555C63;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.lista-compromissos{
+    margin-top: 24px;
+    list-style: none;
+    /* list-style-image: url(../Imagens/icon-transparencia.png); */
+}
+
+.lista-compromissos li{
+    display: flex;
+    align-items: start;
+    gap: 12px;
+}
+
+.lista-compromissos li::before{
+    content: url(../Imagens/icon-transparencia.png);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+}
